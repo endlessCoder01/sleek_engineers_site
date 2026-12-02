@@ -47,6 +47,11 @@ export const metadata: Metadata = {
     description: site.description,
   },
   robots: { index: true, follow: true },
+  verification: {
+    other: {
+      "msvalidate.01": "3EB84D3948A1A8F941AC1EB4553B1C48",
+    },
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
