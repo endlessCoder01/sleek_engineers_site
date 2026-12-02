@@ -4,9 +4,9 @@ import SocialLinks from "../components/SocialLinks";
 import { createPageMetadata } from "../lib/site";
 
 export const metadata = createPageMetadata({
-  title: "About",
+  title: "About Our Software Company in Harare, Zimbabwe",
   description:
-    "Learn how Sleek Engineering helps ambitious businesses build better digital products from Zimbabwe.",
+    "Sleek Engineering is a Zimbabwean software company in Harare bringing product thinking, design, engineering and cybersecurity together for growing businesses.",
   path: "/about",
 });
 

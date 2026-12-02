@@ -4,7 +4,7 @@ import SocialLinks from "../components/SocialLinks";
 import { createPageMetadata } from "../lib/site";
 
 export const metadata = createPageMetadata({
-  title: "Contact",
+  title: "Contact a Software Developer in Harare",
   description: "Contact Sleek Engineering in Harare, Zimbabwe for website development, mobile apps, or cybersecurity. Email info@sleekengineering.co.zw.",
   path: "/contact",
 });

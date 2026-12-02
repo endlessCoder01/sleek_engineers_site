@@ -4,8 +4,9 @@ import SocialLinks from "../components/SocialLinks";
 import { createPageMetadata } from "../lib/site";
 
 export const metadata = createPageMetadata({
-  title: "Work",
-  description: "Selected digital product work and capabilities from Sleek Engineering.",
+  title: "Our Work: Web, Mobile & Security Projects",
+  description:
+    "Examples of the web platforms, mobile apps and cybersecurity reviews Sleek Engineering delivers for businesses in Zimbabwe and worldwide.",
   path: "/work",
 });
 
